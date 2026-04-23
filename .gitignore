@@ -1,0 +1,24 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Local environments and build outputs
+.venv/
+venv/
+dist/
+build/
+node_modules/
+
+# Downloaded model artifacts
+models/rave/
+models/mediapipe/
+
+# Editor directories and files
+.vscode/*
+!.vscode/tasks.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
